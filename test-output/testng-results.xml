@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="13" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-07T21:00:54 IST" name="Default suite" finished-at="2026-07-07T21:11:22 IST" duration-ms="628492">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-07-07T21:00:54 IST" name="Default test" finished-at="2026-07-07T21:11:22 IST" duration-ms="628492">
+      <class name="com.bstackdemo.runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:00:54 IST" name="setUpClass" finished-at="2026-07-07T21:00:55 IST" duration-ms="898" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@330f7d20]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:00:55 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:01:12 IST" duration-ms="17534" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["User registration availability and email validation scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:01:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:02:21 IST" duration-ms="68628" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["User login authentication and logout scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:02:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:02:49 IST" duration-ms="28041" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Home page and product listing scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:02:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:03:32 IST" duration-ms="43460" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Product vendor filter scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:03:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:03:59 IST" duration-ms="27147" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Product price sort scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:03:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:05:05 IST" duration-ms="65964" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Cart add and cart view scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Failed test cases:
+TC031 Add products from different vendor filters -> no such element: Unable to locate element: {"method":"css selector","selector":".shelf-item__title"}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Failed test cases:
+TC031 Add products from different vendor filters -> no such element: Unable to locate element: {"method":"css selector","selector":".shelf-item__title"}
+at org.testng.Assert.fail(Assert.java:111)
+at com.bstackdemo.steps.BStackDemoSteps.allExecutedTestCasesShouldPass(BStackDemoSteps.java:865)
+at ✽.all executed test cases should pass(file:///C:/Users/NI20696034/git/BstackFinal/bstackdemo-selenium-cucumber-v3/src/test/resources/features/bstackdemo_execution_flow.feature:39)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:05:05 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:05:58 IST" duration-ms="52565" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Cart quantity total and remove scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:05:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:06:57 IST" duration-ms="59522" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Checkout navigation and pincode validation scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:06:57 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:09:01 IST" duration-ms="123194" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Checkout mandatory field validation scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:09:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:09:37 IST" duration-ms="36713" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Checkout order and confirmation scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:09:37 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:10:29 IST" duration-ms="52104" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Logout and browser security scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:10:29 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:10:48 IST" duration-ms="18949" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Framework wait screenshot and report scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:10:48 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:11:06 IST" duration-ms="17367" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Chrome browser compatibility and responsive scenarios"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:11:06 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-07-07T21:11:22 IST" duration-ms="16294" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Edge browser compatibility scenario"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["BStackDemo scenarios sorted by real user execution flow"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.bstackdemo.runner.TestRunner@c0c2f8d]" started-at="2026-07-07T21:11:22 IST" name="tearDownClass" finished-at="2026-07-07T21:11:22 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.bstackdemo.runner.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

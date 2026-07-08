@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="627.614" tests="14" skipped="0" failures="1" errors="0">
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="User registration availability and email validation scenarios" time="17.435">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute registration and email validation test cases TC001 to TC005..passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="User login authentication and logout scenarios" time="68.62">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute login authentication and logout test cases TC006 to TC012....passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Home page and product listing scenarios" time="28.031">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute home page and product listing test cases TC013 to TC017......passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Product vendor filter scenarios" time="43.451">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute product vendor filter test cases TC018 to TC021..............passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Product price sort scenarios" time="27.137">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute product price sort test cases TC022 to TC024.................passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Cart add and cart view scenarios" time="65.957">
+<failure type="java.lang.AssertionError" message="Failed test cases:
+TC031 Add products from different vendor filters -&gt; no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.shelf-item__title&quot;}">
+<![CDATA[java.lang.AssertionError: Failed test cases:
+TC031 Add products from different vendor filters -> no such element: Unable to locate element: {"method":"css selector","selector":".shelf-item__title"}
+	at org.testng.Assert.fail(Assert.java:111)
+	at com.bstackdemo.steps.BStackDemoSteps.allExecutedTestCasesShouldPass(BStackDemoSteps.java:865)
+	at ✽.all executed test cases should pass(file:///C:/Users/NI20696034/git/BstackFinal/bstackdemo-selenium-cucumber-v3/src/test/resources/features/bstackdemo_execution_flow.feature:39)
+]]>
+</failure>
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute cart add and cart view test cases TC025 to TC031.............passed
+Then all executed test cases should pass....................................failed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Cart quantity total and remove scenarios" time="52.56">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute cart quantity total and remove test cases TC032 to TC038.....passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Checkout navigation and pincode validation scenarios" time="59.516">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute checkout navigation and pincode test cases TC039 to TC046....passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Checkout mandatory field validation scenarios" time="123.188">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute checkout validation test cases TC047 to TC053................passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Checkout order and confirmation scenarios" time="36.706">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute checkout order test cases TC054 to TC055.....................passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Logout and browser security scenarios" time="52.1">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute logout and browser security test cases TC056 to TC057........passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Framework wait screenshot and report scenarios" time="18.942">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute framework wait screenshot and report test cases TC058 to TC061.passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Chrome browser compatibility and responsive scenarios" time="17.36">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute chrome compatibility and responsive test cases TC062 and TC064.passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="BStackDemo scenarios sorted by real user execution flow" name="Edge browser compatibility scenario" time="16.288">
+<system-out><![CDATA[
+Given I am on the BStackDemo home page......................................passed
+When I execute edge compatibility test case TC063...........................passed
+Then all executed test cases should pass....................................passed
+]]></system-out>
+</testcase>
+</testsuite>
